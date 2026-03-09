@@ -41,12 +41,12 @@ function Cube() {
         const loader = new THREE.TextureLoader();
 
         const texturePaths = [
+            `src/assets/text-to-image (3).png`,
             `src/assets/text-to-image (1).png`,
+            `src/assets/text-to-image (2).png`,
+            `src/assets/text-to-image (3).png`,
             `src/assets/text-to-image (1).png`,
-            `src/assets/text-to-image (1).png`,
-            `src/assets/text-to-image (1).png`,
-            `src/assets/text-to-image (1).png`,
-            `src/assets/text-to-image (1).png`,
+            `src/assets/text-to-image (2).png`,
         ];
 
         const materials = texturePaths.map((path) => {
